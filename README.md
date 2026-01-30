@@ -45,6 +45,6 @@ The dataset includes:
 ## Contributors
 - Juhi Jaikar
 - Heramb Unavane
-Academic group project
+- Academic group project
 ## 📊 Project Structure
 
