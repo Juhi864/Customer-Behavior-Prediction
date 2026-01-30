@@ -42,6 +42,9 @@ The dataset includes:
 - Jupyter Notebooks
 
 ---
-
+## Contributors
+- Juhi Jaikar
+- Heramb Unavane
+Academic group project
 ## 📊 Project Structure
 
